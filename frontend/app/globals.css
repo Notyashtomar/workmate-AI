@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f3f4f1;
+  --surface: #ffffff;
+  --surface-2: #f7f7f4;
+  --ink: #1c1e1b;
+  --muted: #5f665f;
+  --line: #e2e3de;
+  --accent: #1f4b46;
+  --accent-2: #e7f1ef;
+  --ok: #1d6b45;
+  --warn: #8a5a12;
+  --danger: #8f2d2d;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #101210;
+  --surface: #171917;
+  --surface-2: #1e201e;
+  --ink: #eceee9;
+  --muted: #a3aaa3;
+  --line: #2c2f2c;
+  --accent: #9dcec6;
+  --accent-2: #1c2c29;
+  --ok: #8dceb0;
+  --warn: #e2c089;
+  --danger: #f0b4b4;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body { min-height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans), sans-serif;
+}
+
+button, input, textarea, select { font: inherit; color: inherit; }
+
+::selection { background: var(--accent-2); }
+
+.tabular { font-variant-numeric: tabular-nums; }
